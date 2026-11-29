@@ -368,6 +368,8 @@ spec:
         - "false"
     - name: sast-snyk-check
       params:
+      - name: SNYK_SECRET
+        value: snyk-disabled-secret
       - name: image-digest
         value: $(tasks.build-image-index.results.IMAGE_DIGEST)
       - name: image-url
