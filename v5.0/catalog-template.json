@@ -18,7 +18,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.stage.redhat.io/confidential-clusters-beta/confidential-cluster-operator-bundle@sha256:8bfd84705e0aa195552dcd72b0bdda4b097f487f9beaa86343c701e626cd7c8f"
+            "image": "registry.stage.redhat.io/confidential-clusters-beta/confidential-cluster-operator-bundle@sha256:2d619643d8cc2f9941be9464065dbb4f8f00c65d8d5ee965151743000fcc7d46"
         }
     ]
 }
