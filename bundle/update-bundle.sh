@@ -11,7 +11,7 @@ set -euo pipefail
 
 export OPERATOR_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/confidential-cluster-rhel9-operator@sha256:c5bfeb1cad04dc9e9718a6645ec59192fd913ef082f066abb09169036917e0b8"
 export COMPUTE_PCRS_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/compute-pcrs-rhel9@sha256:3b87a6a95c12dd7bf164490736d26c5d9411a9ae2fca84a03efc9b8f7418bcf1"
-export REG_SERVER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/registration-server-rhel9@sha256:1f12f277b81353ee7558bcfba42c82870d1a08174cca27ff8c22216d5c7266b8"
+export REG_SERVER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/registration-server-rhel9@sha256:fe9030cddb08cb6195a6519582ec709d21ca2b89a16a5b8f5522bfec0b53e398"
 export ATTESTATION_KEY_REGISTER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/attestation-key-register-rhel9@sha256:94578954e6e55d8531d3db6667fe4334f5011b2d4ace63ba87d29ea2d89be56b"
 export TRUSTEE_IMAGE="registry.redhat.io/build-of-trustee/trustee-rhel9@sha256:badc4d357d15c495d695fd84736ebdffdad4b9fb3ec89c40c9b47a1c2b3a9d41"
 
