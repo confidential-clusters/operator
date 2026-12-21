@@ -5,7 +5,6 @@
 #
 # SPDX-License-Identifier: CC0-1.0
 
-ARG build_type=release
 ARG build_target=operator
 ARG deployment_base=registry.access.redhat.com/ubi9/ubi-minimal
 ARG VERSION=0.2.3
@@ -15,7 +14,7 @@ FROM quay.io/konflux-ci/operator-sdk-builder:latest AS operator-sdk
 # Unified builder stage, compiles all binaries in a single cargo invocation.
 FROM registry.redhat.io/confidential-clusters-beta/buildroot-rhel9@sha256:84c4e5a2bb4f761d77dee1bc51894c1d43449b4f3d4b54f2fb784f90d3bc821f AS builder
 LABEL project=trusted-cluster-operator
-ARG build_type
+ARG build_type=release
 ENV OPENSSL_NO_VENDOR=1
 WORKDIR /build
 
