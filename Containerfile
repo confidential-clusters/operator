@@ -79,7 +79,7 @@ COPY operator/attestation-key-register/src attestation-key-register/src
 RUN release_flag="" && \
     if [ "$build_type" = release ]; then release_flag="--release"; fi && \
     cargo build \
-      --all-features \
+      --no-default-features --features openshift \
       -p operator \
       -p compute-pcrs \
       -p register-server \
