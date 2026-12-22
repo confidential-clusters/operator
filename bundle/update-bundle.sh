@@ -26,7 +26,7 @@ export COMPUTE_PCRS_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/c
 
 
 # register-server image
-export REG_SERVER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/registration-server-rhel9@sha256:fe9030cddb08cb6195a6519582ec709d21ca2b89a16a5b8f5522bfec0b53e398"
+export REG_SERVER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/registration-server-rhel9@sha256:e894dc3ebdf49f31fa1518d6123c0c4c08b7fd72934d0b144c653e48928597fa"
 
 
 
