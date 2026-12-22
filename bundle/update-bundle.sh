@@ -20,7 +20,7 @@ export OPERATOR_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/confi
 
 
 # compute-pcrs image
-export COMPUTE_PCRS_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/compute-pcrs-rhel9@sha256:4b781af77af536c962f2820142bbc140fdd9407d5d560502245f664ddb6195b4"
+export COMPUTE_PCRS_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/compute-pcrs-rhel9@sha256:76adaab3b9f0257676e1ac3c923614a6e1eb87e2c5e490238d33b6abbf88aac5"
 
 
 
