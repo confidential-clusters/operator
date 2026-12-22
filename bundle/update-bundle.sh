@@ -13,7 +13,7 @@ set -euo pipefail
 
 
 # Operator image
-export OPERATOR_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/confidential-cluster-rhel9-operator@sha256:d8a2b9d2fd77f4ccc481ec24e6bade0eaaf3b944481521c642a15dca7a0708c5"
+export OPERATOR_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/confidential-cluster-rhel9-operator@sha256:d7497bd20b3cf51153a5f68a6b002857efd285baf4d0d3ede8b6089f087454ab"
 
 
 
