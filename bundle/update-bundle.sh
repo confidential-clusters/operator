@@ -32,7 +32,7 @@ export REG_SERVER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/reg
 
 
 # attestation-key-register image
-export ATTESTATION_KEY_REGISTER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/attestation-key-register-rhel9@sha256:4d1ad0f4065dacb077d6203b2139549180a4d4059f54f54c06bd6053a9952f61"
+export ATTESTATION_KEY_REGISTER_IMAGE="registry.stage.redhat.io/confidential-clusters-beta/attestation-key-register-rhel9@sha256:9e6ade11d664c6b3c1c33296f76d38bdefe4d1f981de52adcf6d6b54226df73c"
 
 
 
